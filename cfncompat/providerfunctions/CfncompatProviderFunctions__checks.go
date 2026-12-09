@@ -189,6 +189,14 @@ func (c *jsiiProxy_CfncompatProviderFunctions) validateFindInMapParameters(mappi
 	return nil
 }
 
+func (c *jsiiProxy_CfncompatProviderFunctions) validateIsDynamicReferenceParameters(reference *string) error {
+	if reference == nil {
+		return fmt.Errorf("parameter reference is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (c *jsiiProxy_CfncompatProviderFunctions) validateJoinParameters(delimiter *string, values *[]*string) error {
 	if delimiter == nil {
 		return fmt.Errorf("parameter delimiter is required, but nil was provided")
@@ -204,6 +212,14 @@ func (c *jsiiProxy_CfncompatProviderFunctions) validateJoinParameters(delimiter 
 func (c *jsiiProxy_CfncompatProviderFunctions) validateLengthOfParameters(value interface{}) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (c *jsiiProxy_CfncompatProviderFunctions) validateParseDynamicReferenceParameters(reference *string) error {
+	if reference == nil {
+		return fmt.Errorf("parameter reference is required, but nil was provided")
 	}
 
 	return nil

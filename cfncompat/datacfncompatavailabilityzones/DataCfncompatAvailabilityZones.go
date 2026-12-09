@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/cdktn-io/cfncompat/0.3.0/docs/data-sources/availability_zones cfncompat_availability_zones}.
+// Represents a {@link https://registry.terraform.io/providers/cdktn-io/cfncompat/0.4.0/docs/data-sources/availability_zones cfncompat_availability_zones}.
 type DataCfncompatAvailabilityZones interface {
 	cdktn.TerraformDataSource
 	AllNames() *[]*string
@@ -331,7 +331,7 @@ func (j *jsiiProxy_DataCfncompatAvailabilityZones) ZoneIds() *[]*string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/cdktn-io/cfncompat/0.3.0/docs/data-sources/availability_zones cfncompat_availability_zones} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/cdktn-io/cfncompat/0.4.0/docs/data-sources/availability_zones cfncompat_availability_zones} Data Source.
 func NewDataCfncompatAvailabilityZones(scope constructs.Construct, id *string, config *DataCfncompatAvailabilityZonesConfig) DataCfncompatAvailabilityZones {
 	_init_.Initialize()
 
@@ -349,7 +349,7 @@ func NewDataCfncompatAvailabilityZones(scope constructs.Construct, id *string, c
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/cdktn-io/cfncompat/0.3.0/docs/data-sources/availability_zones cfncompat_availability_zones} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/cdktn-io/cfncompat/0.4.0/docs/data-sources/availability_zones cfncompat_availability_zones} Data Source.
 func NewDataCfncompatAvailabilityZones_Override(d DataCfncompatAvailabilityZones, scope constructs.Construct, id *string, config *DataCfncompatAvailabilityZonesConfig) {
 	_init_.Initialize()
 

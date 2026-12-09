@@ -13,7 +13,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/cdktn-io/cfncompat/0.3.0/docs cfncompat}.
+// Represents a {@link https://registry.terraform.io/providers/cdktn-io/cfncompat/0.4.0/docs cfncompat}.
 type CfncompatProvider interface {
 	cdktn.TerraformProvider
 	AccessKey() *string
@@ -80,6 +80,9 @@ type CfncompatProvider interface {
 	SharedCredentialsFiles() *[]*string
 	SetSharedCredentialsFiles(val *[]*string)
 	SharedCredentialsFilesInput() *[]*string
+	SignalBucket() *string
+	SetSignalBucket(val *string)
+	SignalBucketInput() *string
 	SkipMetadataApiCheck() interface{}
 	SetSkipMetadataApiCheck(val interface{})
 	SkipMetadataApiCheckInput() interface{}
@@ -129,6 +132,7 @@ type CfncompatProvider interface {
 	ResetSecretKey()
 	ResetSharedConfigFiles()
 	ResetSharedCredentialsFiles()
+	ResetSignalBucket()
 	ResetSkipMetadataApiCheck()
 	ResetToken()
 	SynthesizeAttributes() *map[string]interface{}
@@ -558,6 +562,26 @@ func (j *jsiiProxy_CfncompatProvider) SharedCredentialsFilesInput() *[]*string {
 	return returns
 }
 
+func (j *jsiiProxy_CfncompatProvider) SignalBucket() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"signalBucket",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CfncompatProvider) SignalBucketInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"signalBucketInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CfncompatProvider) SkipMetadataApiCheck() interface{} {
 	var returns interface{}
 	_jsii_.Get(
@@ -629,7 +653,7 @@ func (j *jsiiProxy_CfncompatProvider) TokenInput() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/cdktn-io/cfncompat/0.3.0/docs cfncompat} Resource.
+// Create a new {@link https://registry.terraform.io/providers/cdktn-io/cfncompat/0.4.0/docs cfncompat} Resource.
 func NewCfncompatProvider(scope constructs.Construct, id *string, config *CfncompatProviderConfig) CfncompatProvider {
 	_init_.Initialize()
 
@@ -647,7 +671,7 @@ func NewCfncompatProvider(scope constructs.Construct, id *string, config *Cfncom
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/cdktn-io/cfncompat/0.3.0/docs cfncompat} Resource.
+// Create a new {@link https://registry.terraform.io/providers/cdktn-io/cfncompat/0.4.0/docs cfncompat} Resource.
 func NewCfncompatProvider_Override(c CfncompatProvider, scope constructs.Construct, id *string, config *CfncompatProviderConfig) {
 	_init_.Initialize()
 
@@ -794,6 +818,14 @@ func (j *jsiiProxy_CfncompatProvider)SetSharedCredentialsFiles(val *[]*string) {
 	_jsii_.Set(
 		j,
 		"sharedCredentialsFiles",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CfncompatProvider)SetSignalBucket(val *string) {
+	_jsii_.Set(
+		j,
+		"signalBucket",
 		val,
 	)
 }
@@ -1085,6 +1117,14 @@ func (c *jsiiProxy_CfncompatProvider) ResetSharedCredentialsFiles() {
 	_jsii_.InvokeVoid(
 		c,
 		"resetSharedCredentialsFiles",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_CfncompatProvider) ResetSignalBucket() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetSignalBucket",
 		nil, // no parameters
 	)
 }

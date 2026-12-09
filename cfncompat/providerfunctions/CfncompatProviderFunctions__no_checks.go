@@ -51,11 +51,19 @@ func (c *jsiiProxy_CfncompatProviderFunctions) validateFindInMapParameters(mappi
 	return nil
 }
 
+func (c *jsiiProxy_CfncompatProviderFunctions) validateIsDynamicReferenceParameters(reference *string) error {
+	return nil
+}
+
 func (c *jsiiProxy_CfncompatProviderFunctions) validateJoinParameters(delimiter *string, values *[]*string) error {
 	return nil
 }
 
 func (c *jsiiProxy_CfncompatProviderFunctions) validateLengthOfParameters(value interface{}) error {
+	return nil
+}
+
+func (c *jsiiProxy_CfncompatProviderFunctions) validateParseDynamicReferenceParameters(reference *string) error {
 	return nil
 }
 

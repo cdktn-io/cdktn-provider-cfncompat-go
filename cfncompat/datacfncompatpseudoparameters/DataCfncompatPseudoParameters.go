@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/cdktn-io/cfncompat/0.3.0/docs/data-sources/pseudo_parameters cfncompat_pseudo_parameters}.
+// Represents a {@link https://registry.terraform.io/providers/cdktn-io/cfncompat/0.4.0/docs/data-sources/pseudo_parameters cfncompat_pseudo_parameters}.
 type DataCfncompatPseudoParameters interface {
 	cdktn.TerraformDataSource
 	AccountId() *string
@@ -377,7 +377,7 @@ func (j *jsiiProxy_DataCfncompatPseudoParameters) UrlSuffix() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/cdktn-io/cfncompat/0.3.0/docs/data-sources/pseudo_parameters cfncompat_pseudo_parameters} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/cdktn-io/cfncompat/0.4.0/docs/data-sources/pseudo_parameters cfncompat_pseudo_parameters} Data Source.
 func NewDataCfncompatPseudoParameters(scope constructs.Construct, id *string, config *DataCfncompatPseudoParametersConfig) DataCfncompatPseudoParameters {
 	_init_.Initialize()
 
@@ -395,7 +395,7 @@ func NewDataCfncompatPseudoParameters(scope constructs.Construct, id *string, co
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/cdktn-io/cfncompat/0.3.0/docs/data-sources/pseudo_parameters cfncompat_pseudo_parameters} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/cdktn-io/cfncompat/0.4.0/docs/data-sources/pseudo_parameters cfncompat_pseudo_parameters} Data Source.
 func NewDataCfncompatPseudoParameters_Override(d DataCfncompatPseudoParameters, scope constructs.Construct, id *string, config *DataCfncompatPseudoParametersConfig) {
 	_init_.Initialize()
 
